@@ -1,0 +1,27 @@
+#Pepsi small $1.29
+##with ice
+##no ice
+
+#Pepsi large $1.59
+##with ice
+##no ice
+
+#Sprite small $1.29
+##with ice
+##no ice
+
+#Sprite large $1.59
+##with ice
+##no ice
+
+#Orange juice small $1.49
+
+#Orange juice large $1.99
+
+#Coffee $2.59
+##Add sugar
+##Add cream
+
+#Iced coffee $3.79
+##Original
+##vanilla

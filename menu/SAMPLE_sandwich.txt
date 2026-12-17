@@ -1,0 +1,19 @@
+#Chicken Sandwich $5.79
+##Extra large
+##Add pickle
+##Add tomato
+
+#Spicy Chicken Sandwich $6.79
+##Extra large 
+##Add pickle
+
+#Premium Chicken Sandwich $8.99
+##Spicy
+##Add pickle
+##Add tomato
+##Add lettuce
+##Add mustard
+
+#Fish Sandwich $6.99
+##Extra large
+##Add cheese
